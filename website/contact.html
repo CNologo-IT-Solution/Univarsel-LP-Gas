@@ -1,0 +1,803 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Universal LP Gas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'universal-green': '#16B315',
+        'deep-forest': '#062B12',
+        'safety-amber': '#D97706',
+        'safety-amber-soft': '#FEF3C7',
+        'safety-amber-deep': '#92400E',
+        'light-primary': '#16B315',
+        'light-on-primary': '#062B12',
+        'light-primary-container': '#DDF7DD',
+        'light-on-primary-container': '#062B12',
+        'light-secondary': '#0F8A0E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E8F8E8',
+        'light-on-secondary-container': '#062B12',
+        'light-tertiary': '#92400E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF3C7',
+        'light-on-tertiary-container': '#78350F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFBF5',
+        'light-on-background': '#062B12',
+        'light-surface': '#FFFBF5',
+        'light-surface-dim': '#E5F3E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4FBF4',
+        'light-surface-container': '#ECF8EC',
+        'light-surface-container-high': '#E1F4E1',
+        'light-surface-container-highest': '#D5EED5',
+        'light-on-surface': '#062B12',
+        'light-surface-variant': '#E1F4E1',
+        'light-on-surface-variant': '#2C4C35',
+        'light-outline': '#5D7D65',
+        'light-outline-variant': '#C7DFC9',
+        'light-inverse-surface': '#062B12',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#16B315',
+        'dark-primary': '#16B315',
+        'dark-on-primary': '#062B12',
+        'dark-primary-container': '#0B461F',
+        'dark-on-primary-container': '#E8F8E8',
+        'dark-secondary': '#6EE76D',
+        'dark-on-secondary': '#062B12',
+        'dark-secondary-container': '#0B461F',
+        'dark-on-secondary-container': '#E8F8E8',
+        'dark-tertiary': '#FBBF24',
+        'dark-on-tertiary': '#451A03',
+        'dark-tertiary-container': '#78350F',
+        'dark-on-tertiary-container': '#FEF3C7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#062B12',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#062B12',
+        'dark-surface-dim': '#041E0D',
+        'dark-surface-bright': '#0E3D1C',
+        'dark-surface-container-lowest': '#041C0C',
+        'dark-surface-container-low': '#093316',
+        'dark-surface-container': '#0D3D1C',
+        'dark-surface-container-high': '#134A24',
+        'dark-surface-container-highest': '#1A592D',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-variant': '#1A4D2A',
+        'dark-on-surface-variant': '#CBE5D0',
+        'dark-outline': '#7AA184',
+        'dark-outline-variant': '#1E522E',
+        'dark-inverse-surface': '#FFFFFF',
+        'dark-inverse-on-surface': '#062B12',
+        'dark-inverse-primary': '#16B315',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'section-xl': '120px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Be Vietnam Pro"', 'sans-serif'],
+        'headline': ['"Be Vietnam Pro"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Be Vietnam Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '66px', letterSpacing: '-1.1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased pb-20 md:pb-0">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Header & Navigation (Shared Shell) -->
+    <header class="sticky top-0 z-40 border-b border-light-outline-variant/70 bg-light-surface/95 backdrop-blur">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+        <a href="index.html" class="flex items-center gap-3 shrink-0" aria-label="Universal LP Gas Home">
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOcAAAA6CAMAAAB8ir7jAAACiFBMVEUAAAD////////////////9/f3///////////////8ApVD///////////////////////8AplEDoVQBplEApVECpVIJoFMJn1AAplECpVIAo08AplAAplD///8AplEAplICplEApVAApVAAp1EApVEAo1EApU8AplEApVAApVAAo08AplEIoFEAplEAplEAplAAp1EAp1H1gB4AplEAplEFolH4diQAp1EApFH0dRryZSHyZSEAplEApVAApVALp1XzZSHzZSLyZCLxZB//zwPxZSAspGb/0gXh8un/zwbzZSHyZSH////yZyH/uxD+vg79pBTzZSL+vw3yZSH/zwXX490to2fxZCH/yQjyYyL/0gShz7hvxZlev43+thPo7uvyZSH9tBIhrmaGzaoIoVP/zgXI3tT7sRLyZCH+qxb9uBGuz77z9vT/wwtMu4KHzan3kB1GsXv/0AX3lBz/0QX/1ANDun7zZCD8uxD5kxzwZCGAzKbh5+RMuIEUp1zG3tL3kh33ih3x8/P8rBfC3dCu3sbe8eay0MFjrYiF1atmwpOp18GDtZvzbyC/0seGsZ37rhdXxIwqsm31exwAplH////yZSL3lBz/1QP/0gTf9Or/yAohsGcUqF204MkGoFH/zwb09fV2yZ5Eun1XvIj/xA1ixpP/zAjW6+DC59T+vBGV0rP4mRuHzan7pxn/wA54xJ1GtXwzsnL5nhr9uBKo1b4Xo1z6ohr8rBj9sRWl2r/zaSH0byAnqmjz+PXl8Ov9tRPY5t/I4dTH3dKD0Kn0dSDo6+mg3b6ZzbJpwZRJrXkQq1z1ex4HnFD3jxsnpWX3hx261siLyKk4sXM8qHFmvpEunGRxt5OpzthQAAAAlHRSTlMAIN+/gBBAMO9ggZ9wkFDPsOJ90Eb37xDvmSC3iR/o2sc+CPt6HBafalMkcCrApZCyff6rZE4FuzMN8N11Xlk6q/hvJiEd/uLWv7qSj4NxPxLl1sWmgH17XTXy7+fNvrSjnI6AeHZqWU05Hfrv7N/VwJ+YlIx/fmZJQkA69PHx7efh38rGv5+fj4t/fltYTyfv6824O9oh7QAADudJREFUaN7lWod3FEUYny13t5urMcQUSCEdiKGKWAABUVCk2bCAoAJi7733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" alt="Universal LP Gas" class="h-9 w-auto object-contain">
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-5 lg:gap-6 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container px-5 lg:px-6 py-2.5">
+          <a href="index.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">Home</a>
+          <div class="relative nav-dropdown">
+            <button type="button" aria-expanded="false" class="nav-dropdown-btn inline-flex items-center gap-1 font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span>Company</span>
+              <span class="material-symbols-outlined text-[18px] transition-transform duration-150" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="nav-dropdown-menu hidden absolute left-0 top-full pt-2 w-60 z-50">
+              <div class="rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-1.5 shadow-lg flex flex-col gap-0.5">
+                <a href="overview.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg text-label-lg font-label transition-colors duration-state-change text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface"><span>Company Overview</span></a><a href="about.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg text-label-lg font-label transition-colors duration-state-change text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface"><span>About Us</span></a><a href="board-of-directors.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg text-label-lg font-label transition-colors duration-state-change text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface"><span>Board of Directors</span></a><a href="careers.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg text-label-lg font-label transition-colors duration-state-change text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface"><span>Careers</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="relative nav-dropdown">
+            <button type="button" aria-expanded="false" class="nav-dropdown-btn inline-flex items-center gap-1 font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span>Solutions</span>
+              <span class="material-symbols-outlined text-[18px] transition-transform duration-150" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="nav-dropdown-menu hidden absolute left-0 top-full pt-2 w-60 z-50">
+              <div class="rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-1.5 shadow-lg flex flex-col gap-0.5">
+                <a href="products.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg text-label-lg font-label transition-colors duration-state-change text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface"><span>Products & Cylinders</span></a><a href="industrial-bulk.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg text-label-lg font-label transition-colors duration-state-change text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface"><span>Industrial, Bulk & HoReCa</span></a><a href="autogas.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg text-label-lg font-label transition-colors duration-state-change text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface"><span>Autogas Locator & Savings</span></a>
+              </div>
+            </div>
+          </div>
+          <a href="dealership.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">Dealership</a>
+          <div class="relative nav-dropdown">
+            <button type="button" aria-expanded="false" class="nav-dropdown-btn inline-flex items-center gap-1 font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span>Resources</span>
+              <span class="material-symbols-outlined text-[18px] transition-transform duration-150" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="nav-dropdown-menu hidden absolute left-0 top-full pt-2 w-60 z-50">
+              <div class="rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-1.5 shadow-lg flex flex-col gap-0.5">
+                <a href="berc-tariff.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg text-label-lg font-label transition-colors duration-state-change text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface"><span>BERC Price & Tariff</span></a><a href="safety-tips.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg text-label-lg font-label transition-colors duration-state-change text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface"><span>Safety Tips</span></a><a href="media-csr.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg text-label-lg font-label transition-colors duration-state-change text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface"><span>Media, Events & CSR</span></a><a href="blog.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-lg text-label-lg font-label transition-colors duration-state-change text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface"><span>Blog & Insights</span></a>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface font-semibold transition-colors duration-state-change ease-state-change whitespace-nowrap">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <!-- Dark Mode Toggle -->
+          <button id="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Toggle dark mode" aria-pressed="false" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change shrink-0">
+            <span id="theme-toggle-icon" class="material-symbols-outlined" aria-hidden="true">dark_mode</span>
+          </button>
+
+          <a href="#contact-form" class="hidden lg:inline-flex items-center gap-2 rounded-full bg-light-surface-container-low px-4 py-2 border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">call</span>
+            <span class="font-mono text-mono-md">+88-02-58810637-40</span>
+          </a>
+
+          <!-- COMPONENT: button-header-cta -->
+          <a href="#contact-form" data-component-id="button-header-cta" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-3 rounded-full bg-deep-forest text-dark-on-surface pl-5 pr-1.5 py-1.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-on-surface-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+            <span data-design-text-token="label-lg">Send Inquiry</span>
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-6 py-4">
+        <nav class="flex flex-col gap-3 max-h-[75vh] overflow-y-auto" aria-label="Mobile navigation">
+          <div class="flex flex-col gap-1"><a href="index.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">Home</a><a href="dealership.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">Dealership</a><a href="contact.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors bg-light-primary-container text-light-on-primary-container dark:bg-dark-primary-container dark:text-dark-on-primary-container font-semibold">Contact</a></div>
+          <div class="pt-2 border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60 flex flex-col gap-1"><span class="px-2.5 py-1 text-label-sm font-label uppercase tracking-wider text-light-on-surface-variant dark:text-dark-on-surface-variant">Company</span><a href="overview.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">Company Overview</a><a href="about.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">About Us</a><a href="board-of-directors.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">Board of Directors</a><a href="careers.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">Careers</a></div>
+          <div class="pt-2 border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60 flex flex-col gap-1"><span class="px-2.5 py-1 text-label-sm font-label uppercase tracking-wider text-light-on-surface-variant dark:text-dark-on-surface-variant">Solutions</span><a href="products.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">Products & Cylinders</a><a href="industrial-bulk.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">Industrial, Bulk & HoReCa</a><a href="autogas.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">Autogas Locator & Savings</a></div>
+          <div class="pt-2 border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60 flex flex-col gap-1"><span class="px-2.5 py-1 text-label-sm font-label uppercase tracking-wider text-light-on-surface-variant dark:text-dark-on-surface-variant">Resources</span><a href="berc-tariff.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">BERC Price & Tariff</a><a href="safety-tips.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">Safety Tips</a><a href="media-csr.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">Media, Events & CSR</a><a href="blog.html" class="font-label text-label-lg py-1.5 px-2.5 rounded-lg transition-colors text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">Blog & Insights</a></div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. Editorial Split-Bento Contact Hero -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-14">
+        <div class="rounded-2xl border border-light-outline-variant bg-light-surface-container-lowest p-6 sm:p-10 lg:p-14">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <!-- Left: Editorial Typography & CTAs -->
+            <div class="lg:col-span-7 flex flex-col items-start gap-6">
+              <span class="inline-flex items-center gap-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-low px-4 py-1.5 font-label text-label-sm uppercase tracking-wider text-light-on-surface">
+                <span class="w-2 h-2 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+                <span>Contact &amp; Support Desk</span>
+              </span>
+
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+                We&#39;re here across all 64 districts.
+              </h1>
+
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-xl text-pretty">
+                Reach our customer care, industrial bulk engineering team, or regional depot coordinators for cylinder orders, safety inspections, and dealership inquiries.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="#contact-form" class="inline-flex items-center justify-center gap-4 rounded-full bg-deep-forest text-dark-on-surface pl-6 pr-2 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-on-surface-variant">
+                  <span>Send a Message</span>
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_downward</span>
+                  </span>
+                </a>
+
+                <a href="#locations" class="inline-flex items-center justify-center gap-3 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high">
+                  <span>Offices &amp; Plants</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right: Direct Contact Bento Card -->
+            <div class="lg:col-span-5 flex flex-col gap-4">
+              <div class="rounded-xl bg-deep-forest text-dark-on-surface p-6 sm:p-7 flex flex-col gap-5 border border-dark-outline-variant">
+                <div class="flex items-start justify-between gap-4">
+                  <div class="flex flex-col gap-1">
+                    <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant">Direct Hotline</span>
+                    <span class="font-mono text-headline-md text-dark-on-surface">+88-02-58810637-40</span>
+                  </div>
+                  <div class="w-11 h-11 rounded-xl bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-light-primary shrink-0">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 pt-4 border-t border-dark-outline-variant">
+                  <div>
+                    <span class="font-label text-label-sm text-dark-on-surface-variant">Email Desk</span>
+                    <p class="font-body text-body-sm text-dark-on-surface mt-0.5">info@universallpgas.com</p>
+                  </div>
+                  <div>
+                    <span class="font-label text-label-sm text-dark-on-surface-variant">Support Hours</span>
+                    <p class="font-body text-body-sm text-dark-on-surface mt-0.5">Sat–Thu · 9 AM – 6 PM</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="rounded-xl border border-light-outline-variant bg-light-surface-container-low p-5 flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Head Office</span>
+                  <span class="font-title text-title-md text-light-on-surface">Chattogram</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">House #24, Road #4, Rose Valley R/A</span>
+                </div>
+
+                <div class="rounded-xl border border-light-outline-variant bg-light-surface-container-low p-5 flex flex-col gap-1.5">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Coastal Terminal</span>
+                  <span class="font-title text-title-md text-light-on-surface">Mongla Port</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">3,040 TON Bulk Storage &amp; Bottling</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Department Desks + Interactive Contact Form -->
+      <section id="contact-form" class="max-w-7xl mx-auto px-4 sm:px-6 pb-section-lg lg:pb-section-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left: Department Directory -->
+          <div class="lg:col-span-5 flex flex-col gap-5">
+            <div class="flex flex-col gap-2">
+              <span class="inline-flex items-center gap-2.5 font-label text-label-sm uppercase tracking-wider text-light-on-surface">
+                <span class="w-5 h-1 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+                <span>Department Desks</span>
+              </span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+                Route your inquiry directly
+              </h2>
+            </div>
+
+            <div class="rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-5 flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center text-light-on-surface shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-light-on-surface">Household Refill &amp; Appliances</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Locate your nearest authorized retailer for 5.5 kg or 12 kg cylinders, stoves, and regulators.</p>
+                <span class="font-mono text-mono-md text-light-on-surface pt-1">care@universallpgas.com</span>
+              </div>
+            </div>
+
+            <div class="rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-5 flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center text-light-on-surface shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path>
+                </svg>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-light-on-surface">Industrial Bulk &amp; Reticulation</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Request a site survey for 35 kg / 45 kg manifolds, LOT/VOT systems, or bulk tanker supply.</p>
+                <span class="font-mono text-mono-md text-light-on-surface pt-1">bulk@universallpgas.com</span>
+              </div>
+            </div>
+
+            <div class="rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-5 flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center text-light-on-surface shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="M12 8v4"></path>
+                  <path d="M12 16h.01"></path>
+                </svg>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-light-on-surface">24/7 Safety &amp; Leak Response</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Immediate technical assistance for cylinder valve checks, regulator replacement, or plant safety.</p>
+                <span class="font-mono text-mono-md text-light-on-surface pt-1">+88-02-58810637-40</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="lg:col-span-7 rounded-2xl border border-light-outline-variant bg-light-surface-container-lowest p-6 sm:p-10">
+            <div class="flex flex-col gap-2 mb-6">
+              <h3 class="font-headline text-headline-md text-light-on-surface">Send us a message</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Fill out the form below and the right regional team will respond within 24 business hours.</p>
+            </div>
+
+            <form onsubmit="submitContactForm(event)" class="flex flex-col gap-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div class="flex flex-col gap-2">
+                  <label for="inquiry-topic" class="font-label text-label-lg text-light-on-surface">Inquiry Topic</label>
+                  <select id="inquiry-topic" name="topic" class="rounded-lg border border-light-outline bg-light-surface-container-lowest px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                    <option value="household">Household Refill / Order</option>
+                    <option value="bulk">Industrial Bulk &amp; HoReCa</option>
+                    <option value="dealership">Dealership &amp; Partner Inquiry</option>
+                    <option value="safety">Safety &amp; Technical Support</option>
+                    <option value="corporate">General Corporate Inquiry</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                  <label for="contact-name" class="font-label text-label-lg text-light-on-surface">Full Name</label>
+                  <input id="contact-name" type="text" required placeholder="e.g. Tanvir Ahmed" class="rounded-lg border border-light-outline bg-light-surface-container-lowest px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                </div>
+
+                <div class="flex flex-col gap-2">
+                  <label for="contact-phone" class="font-label text-label-lg text-light-on-surface">Mobile Number</label>
+                  <input id="contact-phone" type="tel" required placeholder="+880 1XXX-XXXXXX" class="rounded-lg border border-light-outline bg-light-surface-container-lowest px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                </div>
+
+                <div class="flex flex-col gap-2">
+                  <label for="contact-email" class="font-label text-label-lg text-light-on-surface">Email Address</label>
+                  <input id="contact-email" type="email" placeholder="name@company.com" class="rounded-lg border border-light-outline bg-light-surface-container-lowest px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <label for="contact-location" class="font-label text-label-lg text-light-on-surface">Division &amp; District</label>
+                <input id="contact-location" type="text" placeholder="e.g. Dhaka — Uttara / Chattogram — Agrabad" class="rounded-lg border border-light-outline bg-light-surface-container-lowest px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <label for="contact-message" class="font-label text-label-lg text-light-on-surface">Message</label>
+                <textarea id="contact-message" rows="4" required placeholder="Tell us your cylinder quantity, bulk requirement, or question..." class="rounded-lg border border-light-outline bg-light-surface-container-lowest px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary"></textarea>
+              </div>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Response within 24 business hours</span>
+                <button type="submit" class="inline-flex items-center justify-center gap-4 rounded-full bg-deep-forest text-dark-on-surface pl-6 pr-2 py-2 font-label text-label-lg hover:bg-light-on-surface-variant transition-colors duration-state-change ease-state-change">
+                  <span>Submit Message</span>
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </span>
+                </button>
+              </div>
+
+              <div id="contact-success" hidden class="rounded-xl bg-light-primary-container border border-light-primary/30 p-4 flex items-start gap-3">
+                <span class="material-symbols-outlined text-light-secondary shrink-0" aria-hidden="true">check_circle</span>
+                <div>
+                  <p class="font-title text-title-md text-light-on-primary-container">Message sent</p>
+                  <p class="font-body text-body-sm text-light-on-primary-container">Thank you for contacting Universal LP Gas. Our regional support coordinator will reach out shortly.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Deep Forest Office & Plant Locations -->
+      <section id="locations" class="bg-deep-forest text-dark-on-surface py-section-lg lg:py-section-xl border-y border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col gap-10">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span class="inline-flex items-center gap-2.5 font-label text-label-sm uppercase tracking-wider text-dark-on-surface">
+                <span class="w-5 h-1 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+                <span>Physical Presence</span>
+              </span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-dark-on-surface text-balance">
+                Offices, terminals &amp; regional depots
+              </h2>
+            </div>
+
+            <div role="tablist" aria-label="Universal LP Gas locations" class="inline-flex flex-wrap items-center gap-2 rounded-full border border-dark-outline-variant bg-dark-surface-container p-1.5 w-fit">
+              <button type="button" role="tab" aria-selected="true" data-loc-tab="hq" onclick="selectLocation(&#39;hq&#39;)" class="loc-tab-btn rounded-full px-5 py-2 font-label text-label-lg bg-light-secondary text-light-on-secondary transition-colors duration-state-change ease-state-change">
+                Head Office
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-loc-tab="mongla" onclick="selectLocation(&#39;mongla&#39;)" class="loc-tab-btn rounded-full px-5 py-2 font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+                Mongla Terminal
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-loc-tab="depots" onclick="selectLocation(&#39;depots&#39;)" class="loc-tab-btn rounded-full px-5 py-2 font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+                32+ Depots
+              </button>
+            </div>
+          </div>
+
+          <!-- Panel 1: Head Office -->
+          <div id="loc-panel-hq" role="tabpanel" class="loc-panel rounded-xl border border-dark-outline-variant bg-dark-surface-container p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 flex flex-col gap-4">
+              <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface">Corporate Headquarters · Chattogram</span>
+              <h3 class="font-headline text-headline-lg text-dark-on-surface">House #24, Road #4, Rose Valley R/A</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Our corporate headquarters in Chattogram oversees executive operations, commercial bulk contracting, dealership approvals, and national logistics coordination.
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-dark-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Telephone</span>
+                  <p class="font-mono text-mono-md text-dark-on-surface mt-1">+88-02-58810637-40</p>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Official Email</span>
+                  <p class="font-mono text-mono-md text-dark-on-surface mt-1">info@universallpgas.com</p>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-5 rounded-xl border border-dark-outline-variant bg-deep-forest p-6 flex flex-col gap-3">
+              <span class="font-title text-title-md text-dark-on-surface">Visiting Hours</span>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Saturday – Thursday: 9:00 AM – 6:00 PM</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Friday: Closed (24/7 Emergency Safety Desk remains active)</p>
+            </div>
+          </div>
+
+          <!-- Panel 2: Mongla Terminal -->
+          <div id="loc-panel-mongla" role="tabpanel" hidden class="loc-panel rounded-xl border border-dark-outline-variant bg-dark-surface-container p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 flex flex-col gap-4">
+              <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface">Coastal Import &amp; Bottling Complex · Bagerhat</span>
+              <h3 class="font-headline text-headline-lg text-dark-on-surface">Mongla Port Industrial Area</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Equipped with deep-water LPG barge offloading, 3,040 TON spherical and bullet storage tanks, automated European bottling carousels, and bulk road-tanker loading bays.
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-dark-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Storage Capacity</span>
+                  <p class="font-mono text-mono-md text-dark-on-surface mt-1">3,040 Metric Tons</p>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Plant Standard</span>
+                  <p class="font-mono text-mono-md text-dark-on-surface mt-1">ISO 9001 &amp; 45001</p>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-5 rounded-xl border border-dark-outline-variant bg-deep-forest p-6 flex flex-col gap-3">
+              <span class="font-title text-title-md text-dark-on-surface">Bulk &amp; Tanker Dispatch</span>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Dedicated loading bays for industrial bulk tankers and regional distributor fleet trucks.</p>
+            </div>
+          </div>
+
+          <!-- Panel 3: 32+ Depots -->
+          <div id="loc-panel-depots" role="tabpanel" hidden class="loc-panel rounded-xl border border-dark-outline-variant bg-dark-surface-container p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 flex flex-col gap-4">
+              <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface">Satellite Distribution · 64 Districts</span>
+              <h3 class="font-headline text-headline-lg text-dark-on-surface">32+ Regional Storage &amp; Refill Hubs</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Strategic satellite depots across Dhaka, Chattogram, Sylhet, Rajshahi, Khulna, Barishal, Rangpur, and Mymensingh ensure rapid cylinder replenishment for 2,500+ retail partners.
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-dark-outline-variant">
+                <div>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Retail Network</span>
+                  <p class="font-mono text-mono-md text-dark-on-surface mt-1">2,500+ Authorized Points</p>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">Distributors</span>
+                  <p class="font-mono text-mono-md text-dark-on-surface mt-1">100+ Regional Partners</p>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-5 rounded-xl border border-dark-outline-variant bg-deep-forest p-6 flex flex-col gap-3">
+              <span class="font-title text-title-md text-dark-on-surface">Find Nearest Depot</span>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Call +88-02-58810637-40 with your upazila name to connect with your local distributor immediately.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Quick Support FAQs -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 py-section-lg lg:py-section-xl">
+        <div class="flex flex-col gap-3 max-w-2xl mb-10">
+          <span class="inline-flex items-center gap-2.5 font-label text-label-sm uppercase tracking-wider text-light-on-surface">
+            <span class="w-5 h-1 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+            <span>Quick Answers</span>
+          </span>
+          <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+            Frequently asked support questions
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="rounded-xl border border-light-outline-variant bg-light-surface-container-low p-6 flex flex-col gap-2.5">
+            <h3 class="font-title text-title-md text-light-on-surface">How fast are home cylinder deliveries?</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              Orders placed through our hotline or local retail points are typically delivered within 1–3 hours in metro and district town areas.
+            </p>
+          </div>
+
+          <div class="rounded-xl border border-light-outline-variant bg-light-surface-container-low p-6 flex flex-col gap-2.5">
+            <h3 class="font-title text-title-md text-light-on-surface">How do I request a bulk site survey?</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              Select &#34;Industrial Bulk &amp; HoReCa&#34; in the form above; our engineering team schedules an on-site safety and load assessment within 48 hours.
+            </p>
+          </div>
+
+          <div class="rounded-xl border border-light-outline-variant bg-light-surface-container-low p-6 flex flex-col gap-2.5">
+            <h3 class="font-title text-title-md text-light-on-surface">What if I smell gas or suspect a valve leak?</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              Turn off the regulator, open windows, avoid switches or flames, and call our 24/7 safety desk at +88-02-58810637-40 immediately.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Deep Forest Footer (Shared Shell) -->
+    <footer class="bg-deep-forest text-dark-on-surface pt-16 pb-10 rounded-t-xl mx-3 sm:mx-4 lg:mx-6">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-10">
+        <div class="md:col-span-4 flex flex-col gap-5">
+          <div class="inline-flex items-center gap-3 bg-light-surface px-4 py-2 rounded-md w-fit">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOcAAAA6CAMAAAB8ir7jAAACiFBMVEUAAAD////////////////9/f3///////////////8ApVD///////////////////////8AplEDoVQBplEApVECpVIJoFMJn1AAplECpVIAo08AplAAplD///8AplEAplICplEApVAApVAAp1EApVEAo1EApU8AplEApVAApVAAo08AplEIoFEAplEAplEAplAAp1EAp1H1gB4AplEAplEFolH4diQAp1EApFH0dRryZSHyZSEAplEApVAApVALp1XzZSHzZSLyZCLxZB//zwPxZSAspGb/0gXh8un/zwbzZSHyZSH////yZyH/uxD+vg79pBTzZSL+vw3yZSH/zwXX490to2fxZCH/yQjyYyL/0gShz7hvxZlev43+thPo7uvyZSH9tBIhrmaGzaoIoVP/zgXI3tT7sRLyZCH+qxb9uBGuz77z9vT/wwtMu4KHzan3kB1GsXv/0AX3lBz/0QX/1ANDun7zZCD8uxD5kxzwZCGAzKbh5+RMuIEUp1zG3tL3kh33ih3x8/P8rBfC3dCu3sbe8eay0MFjrYiF1atmwpOp18GDtZvzbyC/0seGsZ37rhdXxIwqsm31exwAplH////yZSL3lBz/1QP/0gTf9Or/yAohsGcUqF204MkGoFH/zwb09fV2yZ5Eun1XvIj/xA1ixpP/zAjW6+DC59T+vBGV0rP4mRuHzan7pxn/wA54xJ1GtXwzsnL5nhr9uBKo1b4Xo1z6ohr8rBj9sRWl2r/zaSH0byAnqmjz+PXl8Ov9tRPY5t/I4dTH3dKD0Kn0dSDo6+mg3b6ZzbJpwZRJrXkQq1z1ex4HnFD3jxsnpWX3hx261siLyKk4sXM8qHFmvpEunGRxt5OpzthQAAAAlHRSTlMAIN+/gBBAMO9ggZ9wkFDPsOJ90Eb37xDvmSC3iR/o2sc+CPt6HBafalMkcCrApZCyff6rZE4FuzMN8N11Xlk6q/hvJiEd/uLWv7qSj4NxPxLl1sWmgH17XTXy7+fNvrSjnI6AeHZqWU05Hfrv7N/VwJ+YlIx/fmZJQkA69PHx7efh38rGv5+fj4t/fltYTyfv6824O9oh7QAADudJREFUaN7lWod3FEUYny13t5urMcQUSCEdiKGKWAABUVCk2bCAoAJi7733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" alt="Universal LP Gas" class="h-8 w-auto object-contain">
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-sm">
+            Delivering clean, safe, and dependable LPG energy to households, commercial kitchens, and industries across Bangladesh.
+          </p>
+          <div class="flex items-center gap-2 font-mono text-mono-md text-light-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">call</span>
+            <span>Hotline: +88-02-58810637-40</span>
+          </div>
+          <div class="flex flex-col gap-2.5 pt-1">
+            <span class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant">Follow Us</span>
+            <div class="flex items-center gap-2.5">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Universal LP Gas on Facebook" class="w-9 h-9 rounded-full bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-dark-on-surface hover:border-light-primary hover:text-light-primary transition-colors">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path></svg>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Universal LP Gas on LinkedIn" class="w-9 h-9 rounded-full bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-dark-on-surface hover:border-light-primary hover:text-light-primary transition-colors">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"></path></svg>
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Universal LP Gas on YouTube" class="w-9 h-9 rounded-full bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-dark-on-surface hover:border-light-primary hover:text-light-primary transition-colors">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.94C17.93 4.8 12 4.8 12 4.8s-5.93 0-7.64.45a2.75 2.75 0 0 0-1.94 1.94A28.7 28.7 0 0 0 2 12a28.7 28.7 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.94c1.71.45 7.64.45 7.64.45s5.93 0 7.64-.45a2.75 2.75 0 0 0 1.94-1.94A28.7 28.7 0 0 0 22 12a28.7 28.7 0 0 0-.42-4.81zM10 15.2V8.8l5.5 3.2-5.5 3.2z"></path></svg>
+              </a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Universal LP Gas on Instagram" class="w-9 h-9 rounded-full bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-dark-on-surface hover:border-light-primary hover:text-light-primary transition-colors">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-3">
+          <h3 class="font-label text-label-lg text-dark-on-surface">Solutions</h3>
+          <a href="products.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Household LPG</a>
+          <a href="industrial-bulk.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Industrial &amp; HoReCa</a>
+          <a href="autogas.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Autogas &amp; Savings</a>
+          <a href="berc-tariff.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">BERC Official Tariff</a>
+          <a href="dealership.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Become a Dealer</a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-3">
+          <h3 class="font-label text-label-lg text-dark-on-surface">Company</h3>
+          <a href="about.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">About Us</a>
+          <a href="overview.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Terminal &amp; Overview</a>
+          <a href="board-of-directors.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Board of Directors</a>
+          <a href="careers.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Careers</a>
+          <a href="media-csr.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Media &amp; CSR Gallery</a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-3">
+          <h3 class="font-label text-label-lg text-dark-on-surface">Resources</h3>
+          <a href="safety-tips.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Safety Tips &amp; Guide</a>
+          <a href="blog.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Blog &amp; Insights</a>
+          <a href="contact.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface">Contact &amp; Support</a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-3">
+          <h3 class="font-label text-label-lg text-dark-on-surface">Head Office</h3>
+          <p class="font-body text-body-sm text-dark-on-surface-variant">
+            House #24, Road #4, Rose Valley R/A, Chattogram
+          </p>
+          <p class="font-body text-body-sm text-dark-on-surface-variant">
+            Coastal Terminal &amp; 3,040 TON Satellite Plants
+          </p>
+          <p class="font-body text-body-sm text-dark-on-surface-variant">
+            info@universallpgas.com
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-dark-outline-variant flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span class="font-body text-body-sm text-dark-on-surface-variant">© 2026 Universal LP Gas. All rights reserved.</span>
+        <span class="font-mono text-mono-md text-dark-on-surface-variant">BERC &amp; Dept. of Explosives Licensed</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Sticky Mobile Call / Order Bar -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-deep-forest border-t border-dark-outline-variant px-4 py-3 flex items-center gap-3">
+    <a href="#contact-form" class="flex-1 inline-flex items-center justify-between gap-2 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant pl-4 pr-1.5 py-1.5 font-label text-label-lg">
+      <span>Call Hotline</span>
+      <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary shrink-0">
+        <span class="material-symbols-outlined" aria-hidden="true">call</span>
+      </span>
+    </a>
+    <a href="#contact-form" class="flex-1 inline-flex items-center justify-between gap-2 rounded-full bg-light-surface text-deep-forest pl-4 pr-1.5 py-1.5 font-label text-label-lg">
+      <span>Send Message</span>
+      <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary shrink-0">
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </span>
+    </a>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuToggle && mobileMenu) {
+      menuToggle.addEventListener('click', () => {
+        const isHidden = mobileMenu.hasAttribute('hidden');
+        if (isHidden) {
+          mobileMenu.removeAttribute('hidden');
+          menuToggle.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileMenu.setAttribute('hidden', '');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    function selectLocation(key) {
+      document.querySelectorAll('.loc-tab-btn').forEach(btn => {
+        const isMatch = btn.getAttribute('data-loc-tab') === key;
+        btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        if (isMatch) {
+          btn.classList.add('bg-light-secondary', 'text-light-on-secondary');
+          btn.classList.remove('text-dark-on-surface-variant');
+        } else {
+          btn.classList.remove('bg-light-secondary', 'text-light-on-secondary');
+          btn.classList.add('text-dark-on-surface-variant');
+        }
+      });
+
+      document.querySelectorAll('.loc-panel').forEach(panel => {
+        if (panel.id === 'loc-panel-' + key) {
+          panel.removeAttribute('hidden');
+        } else {
+          panel.setAttribute('hidden', '');
+        }
+      });
+    }
+
+    function submitContactForm(e) {
+      e.preventDefault();
+      const success = document.getElementById('contact-success');
+      if (success) success.removeAttribute('hidden');
+    }
+
+    function toggleTheme() {
+      const root = document.documentElement;
+      const isDark = root.classList.toggle('dark');
+      const btn = document.getElementById('theme-toggle');
+      const icon = document.getElementById('theme-toggle-icon');
+      if (btn) btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      if (icon) icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+    }
+  </script>
+
+
+  <script id="navbar-dropdown-script">
+    (function () {
+      const dropdowns = document.querySelectorAll('.nav-dropdown');
+      function closeAll(except) {
+        dropdowns.forEach(dd => {
+          if (dd === except) return;
+          const menu = dd.querySelector('.nav-dropdown-menu');
+          const btn = dd.querySelector('.nav-dropdown-btn');
+          if (menu) menu.classList.add('hidden');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+        });
+      }
+      dropdowns.forEach(dd => {
+        const btn = dd.querySelector('.nav-dropdown-btn');
+        const menu = dd.querySelector('.nav-dropdown-menu');
+        if (!btn || !menu) return;
+        let closeTimer = null;
+        dd.addEventListener('mouseenter', () => {
+          if (closeTimer) clearTimeout(closeTimer);
+          closeAll(dd);
+          menu.classList.remove('hidden');
+          btn.setAttribute('aria-expanded', 'true');
+        });
+        dd.addEventListener('mouseleave', () => {
+          closeTimer = setTimeout(() => {
+            menu.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+          }, 120);
+        });
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const isHidden = menu.classList.contains('hidden');
+          closeAll(isHidden ? dd : null);
+          if (isHidden) {
+            menu.classList.remove('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      });
+      document.addEventListener('click', () => closeAll(null));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeAll(null);
+      });
+    })();
+  </script>
+
+</body></html>
